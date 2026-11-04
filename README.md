@@ -1,5 +1,8 @@
 # SwipeCell
 
+> [!NOTE]
+> **This package is no longer maintained.** Inside a `List`, use SwiftUI's native [`swipeActions(edge:allowsFullSwipe:content:)`](https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:)) (iOS 15+). Existing versions keep working with Swift Package Manager.
+
 ### Preview
 ![](https://github.com/EnesKaraosman/SwipeCell/blob/master/Sources/SwipeCell/Resources/swipe_cell_both.png)
 
